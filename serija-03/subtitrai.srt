@@ -1,0 +1,332 @@
+1
+00:00:00,000 --> 00:00:03,384
+Įsivaizduokite, kad išmetate kamuolį į viršų,
+
+2
+00:00:03,384 --> 00:00:06,393
+o jis, užuot kritęs, lekia vis greičiau.
+
+3
+00:00:06,493 --> 00:00:09,005
+Būtent taip elgiasi mūsų Visata.
+
+4
+00:00:09,105 --> 00:00:13,052
+Beveik trisdešimt metų manėme, kad ją stumia paslaptinga
+
+5
+00:00:13,052 --> 00:00:16,365
+tamsioji energija, ir ta stūma niekada nekinta.
+
+6
+00:00:16,465 --> 00:00:20,577
+Tačiau milžiniškas trimatis galaktikų žemėlapis dabar šnabžda: o jeigu ji silpsta?
+
+7
+00:00:20,677 --> 00:00:22,172
+Jei tai tiesa, fizikai turės perrašyti vadovėlius.
+
+8
+00:00:22,272 --> 00:00:25,457
+Jei ne, kažkur slypi klaida.
+
+9
+00:00:25,557 --> 00:00:28,632
+Šiandien išsiaiškinsime, kas teisus, kodėl
+
+10
+00:00:28,632 --> 00:00:31,707
+viskas pakibo ant sprogstančių žvaigždžių,
+
+11
+00:00:31,707 --> 00:00:37,711
+ir kodėl kai kurie tyrėjai sako dar daugiau: galbūt Visata apskritai nebegreitėja.
+
+12
+00:00:37,792 --> 00:00:39,538
+Pradėkime nuo pradžių.
+
+13
+00:00:39,638 --> 00:00:43,839
+Tūkstantis devyni šimtai devyniasdešimt aštuntaisiais dvi astronomų
+
+14
+00:00:43,839 --> 00:00:47,601
+komandos matavo tolimas supernovas, sprogstančias žvaigždes.
+
+15
+00:00:47,701 --> 00:00:51,526
+Jos tikėjosi pamatyti, kaip Visatos plėtimasis lėtėja.
+
+16
+00:00:51,626 --> 00:00:56,883
+Vietoj to supernovos atrodė blankesnės, nei turėtų: plėtimasis greitėjo.
+
+17
+00:00:56,983 --> 00:01:00,165
+Tai, kas jį stumia, pavadinta tamsiąja energija.
+
+18
+00:01:00,265 --> 00:01:03,503
+Manoma, kad ji sudaro apie septyniasdešimt procentų
+
+19
+00:01:03,503 --> 00:01:06,423
+visos Visatos, nors niekas nežino, kas ji yra.
+
+20
+00:01:06,523 --> 00:01:11,732
+Standartinis modelis daro paprasčiausią prielaidą: ši energija visada vienoda.
+
+21
+00:01:11,832 --> 00:01:14,491
+Vakar, šiandien ir po milijardų metų.
+
+22
+00:01:14,591 --> 00:01:17,263
+Būtent šią prielaidą dabar ir bandoma sugriauti.
+
+23
+00:01:17,333 --> 00:01:20,473
+Prietaisas, sukėlęs audrą, vadinasi DESI.
+
+24
+00:01:20,573 --> 00:01:25,447
+Jis stovi ant teleskopo Arizonoje ir vienu metu gaudo tūkstančių galaktikų šviesą.
+
+25
+00:01:25,547 --> 00:01:28,193
+Ankstyvojoje Visatoje sklido garso bangos, ir
+
+26
+00:01:28,193 --> 00:01:31,016
+jos paliko galaktikų išsidėstyme tarsi liniuotę.
+
+27
+00:01:31,116 --> 00:01:36,868
+Matuodami ją skirtingais atstumais, mokslininkai mato, kaip Visata plėtėsi.
+
+28
+00:01:36,968 --> 00:01:39,156
+Antrajame duomenų leidime panaudota daugiau
+
+29
+00:01:39,156 --> 00:01:41,496
+nei keturiolika milijonų galaktikų ir kvazarų.
+
+30
+00:01:41,596 --> 00:01:44,862
+Vieni DESI duomenys dar dera su standartiniu modeliu.
+
+31
+00:01:44,962 --> 00:01:50,851
+Tačiau pridėjus pirmykštės Visatos šviesą ir supernovas, pasirodo įtrūkimas.
+
+32
+00:01:50,951 --> 00:01:54,844
+Ir jo dydis labai priklauso nuo to, kurias supernovas pasirinksite.
+
+33
+00:01:54,917 --> 00:01:57,171
+Kiek rimtas tas įtrūkimas?
+
+34
+00:01:57,271 --> 00:01:59,212
+Fizikai jį matuoja sigmomis.
+
+35
+00:01:59,312 --> 00:02:02,968
+Kuo daugiau sigmų, tuo sunkiau viską paaiškinti atsitiktinumu.
+
+36
+00:02:03,068 --> 00:02:07,492
+Trys sigmos reiškia maždaug vieną atsitiktinumą iš trijų šimtų septyniasdešimties.
+
+37
+00:02:07,592 --> 00:02:10,857
+Atrodo daug, bet atradimui reikalaujama penkių, tai yra
+
+38
+00:02:10,857 --> 00:02:14,122
+maždaug vieno iš milijono ir septynių šimtų tūkstančių.
+
+39
+00:02:14,222 --> 00:02:16,924
+DESI rezultatai svyravo nuo dviejų ir aštuonių
+
+40
+00:02:16,924 --> 00:02:19,801
+dešimtųjų iki keturių ir dviejų dešimtųjų sigmos.
+
+41
+00:02:19,901 --> 00:02:22,173
+Įspūdingas skaičius, keturios su trupučiu, sužibėjo antraštėse.
+
+42
+00:02:22,273 --> 00:02:25,849
+Tačiau sigma turi silpną vietą: ji nieko nesako
+
+43
+00:02:25,849 --> 00:02:29,120
+apie klaidas, kurių dar niekas nepastebėjo.
+
+44
+00:02:29,220 --> 00:02:31,468
+Ir kai kurie astronomai ėmė jų ieškoti.
+
+45
+00:02:31,542 --> 00:02:34,181
+Tam tikro tipo supernovos yra tarsi vienodo
+
+46
+00:02:34,181 --> 00:02:36,759
+ryškumo žvakės: kuo blankesnė, tuo toliau.
+
+47
+00:02:36,859 --> 00:02:40,915
+Bet artimas ir tolimas žvakes stebėjo skirtingi teleskopai, ir
+
+48
+00:02:40,915 --> 00:02:44,775
+net menkiausias nesuderinimas gali sukurti netikrą signalą.
+
+49
+00:02:44,875 --> 00:02:49,065
+Kembridžo astrofizikas Džordžas Efstatiju rado būtent tokį įtartiną poslinkį.
+
+50
+00:02:49,165 --> 00:02:54,741
+Vėliau supernovų komanda perkalibravo savo duomenis, ir garsusis signalas
+
+51
+00:02:54,741 --> 00:03:00,623
+nukrito nuo keturių ir dviejų dešimtųjų iki trijų ir dviejų dešimtųjų sigmos.
+
+52
+00:03:00,723 --> 00:03:01,623
+Atrodytų, byla baigta?
+
+53
+00:03:01,723 --> 00:03:02,623
+Ne.
+
+54
+00:03:02,723 --> 00:03:05,142
+Kitas tyrimas ištaisė klaidas vertinant galaktikų, kuriose sprogo supernovos, mases.
+
+55
+00:03:05,242 --> 00:03:08,376
+Ir tada trys atnaujinti rinkiniai sutarė: nuo trijų
+
+56
+00:03:08,376 --> 00:03:11,325
+ir dviejų iki trijų ir keturių dešimtųjų sigmos.
+
+57
+00:03:11,425 --> 00:03:13,428
+Signalas susilpnėjo, bet neišnyko.
+
+58
+00:03:13,528 --> 00:03:19,213
+O dalis statistikų, vertindami kitu metodu, įtikinamų įrodymų vis tiek neranda.
+
+59
+00:03:19,292 --> 00:03:21,976
+O dabar drąsiausia idėja.
+
+60
+00:03:22,076 --> 00:03:25,963
+Pietų Korėjos Jonsėjaus universiteto komanda teigia: supernovų
+
+61
+00:03:25,963 --> 00:03:29,912
+ryškumas priklauso nuo to, kokio amžiaus žvaigždės jas pagimdė.
+
+62
+00:03:30,012 --> 00:03:33,708
+O tolimoje, jaunesnėje Visatoje žvaigždės buvo jaunesnės.
+
+63
+00:03:33,808 --> 00:03:38,158
+Įvedus šią pataisą, jų skaičiavimuose Visatos greitėjimas išnyksta.
+
+64
+00:03:38,258 --> 00:03:41,786
+Tai apverstų atradimą, už kurį skirta Nobelio premija.
+
+65
+00:03:41,886 --> 00:03:43,322
+Atsakas buvo greitas.
+
+66
+00:03:43,422 --> 00:03:46,149
+Didelė tyrėjų grupė, tarp jų ir du tos premijos
+
+67
+00:03:46,149 --> 00:03:48,586
+laureatai, pareiškė, kad amžiaus skirtumas
+
+68
+00:03:48,586 --> 00:03:51,487
+pervertintas tris ar net penkis kartus, o įprastos
+
+69
+00:03:51,487 --> 00:03:53,866
+pataisos šį poveikį jau beveik panaikina.
+
+70
+00:03:53,966 --> 00:03:55,429
+Korėjiečiai su tuo nesutinka.
+
+71
+00:03:55,529 --> 00:03:56,563
+Ginčas tęsiasi.
+
+72
+00:03:56,625 --> 00:03:59,957
+Taigi, ar tamsioji energija silpsta?
+
+73
+00:04:00,057 --> 00:04:03,777
+Sąžiningas atsakymas: galbūt, bet tai neįrodyta.
+
+74
+00:04:03,877 --> 00:04:07,739
+Negalime sakyti, kad Visata susitrauks, ar kad plėtimasis sustojo.
+
+75
+00:04:07,839 --> 00:04:09,156
+Galime sakyti, kad pirmą kartą per daugelį
+
+76
+00:04:09,156 --> 00:04:10,536
+metų standartinis modelis gavo rimtą iššūkį.
+
+77
+00:04:10,636 --> 00:04:14,400
+Atsakymas artėja: DESI jau baigė suplanuotą žemėlapį,
+
+78
+00:04:14,400 --> 00:04:18,093
+kuriame daugiau nei keturiasdešimt septyni milijonai
+
+79
+00:04:18,093 --> 00:04:22,283
+galaktikų ir kvazarų, o viso penkerių metų tyrimo rezultatų
+
+80
+00:04:22,283 --> 00:04:25,763
+laukiama du tūkstančiai dvidešimt septintaisiais.
+
+81
+00:04:25,863 --> 00:04:27,006
+O kaip manote jūs: tai naujas atradimas ar matavimo klaida?
+
+82
+00:04:27,106 --> 00:04:31,340
+Parašykite komentaruose ir užsiprenumeruokite „Kosmoso
+
+83
+00:04:31,340 --> 00:04:35,496
+tyrinėtoją“, kad nepraleistumėte, kuo viskas baigsis.
+
